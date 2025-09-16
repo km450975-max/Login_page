@@ -4,7 +4,7 @@ build/
 .idea/
 *.iml
 
-# Track your source code
+# Track project source files
 !lib/
 !pubspec.yaml
 !README.md
